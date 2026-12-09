@@ -1,0 +1,326 @@
+{
+  "poblacion": {
+    "clientes": 7700,
+    "eventos": 403,
+    "prevalencia": 0.052337662337662336
+  },
+  "particion": {
+    "train": 5390,
+    "train_eventos": 282,
+    "test": 2310,
+    "test_eventos": 121
+  },
+  "elegidos": {
+    "S1 solicitud": [
+      "Reg. logística L2",
+      "ninguno"
+    ],
+    "S2 solicitud + comportamiento": [
+      "Reg. logística L2",
+      "SMOTE"
+    ],
+    "S3 + buró (referencia)": [
+      "Reg. logística L2",
+      "class_weight"
+    ]
+  },
+  "prueba": {
+    "S1 solicitud": {
+      "auc_pr": 0.06530631860493583,
+      "auc_pr_ic": [
+        0.04598714449011076,
+        0.09594227323175337
+      ],
+      "auc_roc": 0.48009770867862983,
+      "brier": 0.049931796043556825,
+      "mora_decil_sup": 0.06926406926406926,
+      "lift_decil": 1.322314049586777,
+      "capturados_decil": 0.1322314049586777,
+      "p_max": 0.13677890565929982,
+      "costos": {
+        "2": {
+          "umbral": 1.01,
+          "costo_modelo": 0.10476190476190476,
+          "costo_aprobar_todos": 0.10476190476190476,
+          "ahorro_pct": 0.0,
+          "rechazados": 0
+        },
+        "3": {
+          "umbral": 1.01,
+          "costo_modelo": 0.15714285714285714,
+          "costo_aprobar_todos": 0.15714285714285714,
+          "ahorro_pct": 0.0,
+          "rechazados": 0
+        },
+        "5": {
+          "umbral": 1.01,
+          "costo_modelo": 0.2619047619047619,
+          "costo_aprobar_todos": 0.2619047619047619,
+          "ahorro_pct": 0.0,
+          "rechazados": 0
+        },
+        "10": {
+          "umbral": 0.10287623584465454,
+          "costo_modelo": 0.5268398268398269,
+          "costo_aprobar_todos": 0.5238095238095238,
+          "ahorro_pct": -0.5785123966942196,
+          "rechazados": 40
+        },
+        "15": {
+          "umbral": 0.07476857198295593,
+          "costo_modelo": 0.7826839826839826,
+          "costo_aprobar_todos": 0.7857142857142857,
+          "ahorro_pct": 0.38567493112947604,
+          "rechazados": 169
+        },
+        "20": {
+          "umbral": 0.03513933881062012,
+          "costo_modelo": 0.9991341991341991,
+          "costo_aprobar_todos": 1.0476190476190477,
+          "ahorro_pct": 4.628099173553723,
+          "rechazados": 2114
+        }
+      }
+    },
+    "S2 solicitud + comportamiento": {
+      "auc_pr": 0.13468795649719004,
+      "auc_pr_ic": [
+        0.10111271634741688,
+        0.19311815099434873
+      ],
+      "auc_roc": 0.7213112897319053,
+      "brier": 0.20760660903390976,
+      "mora_decil_sup": 0.15584415584415584,
+      "lift_decil": 2.975206611570248,
+      "capturados_decil": 0.2975206611570248,
+      "p_max": 0.9994707348319136,
+      "costos": {
+        "2": {
+          "umbral": 0.999457701130652,
+          "costo_modelo": 0.10519480519480519,
+          "costo_aprobar_todos": 0.10476190476190476,
+          "ahorro_pct": -0.4132231404958553,
+          "rechazados": 1
+        },
+        "3": {
+          "umbral": 0.999457701130652,
+          "costo_modelo": 0.15757575757575756,
+          "costo_aprobar_todos": 0.15714285714285714,
+          "ahorro_pct": -0.2754820936639035,
+          "rechazados": 1
+        },
+        "5": {
+          "umbral": 0.8944384212873906,
+          "costo_modelo": 0.2558441558441558,
+          "costo_aprobar_todos": 0.2619047619047619,
+          "ahorro_pct": 2.3140495867768784,
+          "rechazados": 28
+        },
+        "10": {
+          "umbral": 0.7271486166176618,
+          "costo_modelo": 0.45194805194805193,
+          "costo_aprobar_todos": 0.5238095238095238,
+          "ahorro_pct": 13.719008264462818,
+          "rechazados": 219
+        },
+        "15": {
+          "umbral": 0.613983814761872,
+          "costo_modelo": 0.6251082251082251,
+          "costo_aprobar_todos": 0.7857142857142857,
+          "ahorro_pct": 20.440771349862263,
+          "rechazados": 461
+        },
+        "20": {
+          "umbral": 0.41157493388725214,
+          "costo_modelo": 0.6298701298701299,
+          "costo_aprobar_todos": 1.0476190476190477,
+          "ahorro_pct": 39.87603305785123,
+          "rechazados": 1072
+        }
+      }
+    },
+    "S3 + buró (referencia)": {
+      "auc_pr": 0.15535654930416426,
+      "auc_pr_ic": [
+        0.11631419192929886,
+        0.2187877611034101
+      ],
+      "auc_roc": 0.7702449135232888,
+      "brier": 0.19986207741531115,
+      "mora_decil_sup": 0.17316017316017315,
+      "lift_decil": 3.305785123966942,
+      "capturados_decil": 0.3305785123966942,
+      "p_max": 0.9885926857875251,
+      "costos": {
+        "2": {
+          "umbral": 0.9973855516005584,
+          "costo_modelo": 0.10476190476190476,
+          "costo_aprobar_todos": 0.10476190476190476,
+          "ahorro_pct": 0.0,
+          "rechazados": 0
+        },
+        "3": {
+          "umbral": 0.9973855516005584,
+          "costo_modelo": 0.15714285714285714,
+          "costo_aprobar_todos": 0.15714285714285714,
+          "ahorro_pct": 0.0,
+          "rechazados": 0
+        },
+        "5": {
+          "umbral": 0.8098098532409652,
+          "costo_modelo": 0.2510822510822511,
+          "costo_aprobar_todos": 0.2619047619047619,
+          "ahorro_pct": 4.132231404958686,
+          "rechazados": 101
+        },
+        "10": {
+          "umbral": 0.7021233855001723,
+          "costo_modelo": 0.43203463203463205,
+          "costo_aprobar_todos": 0.5238095238095238,
+          "ahorro_pct": 17.520661157024797,
+          "rechazados": 283
+        },
+        "15": {
+          "umbral": 0.4880702963474645,
+          "costo_modelo": 0.5567099567099567,
+          "costo_aprobar_todos": 0.7857142857142857,
+          "ahorro_pct": 29.14600550964187,
+          "rechazados": 831
+        },
+        "20": {
+          "umbral": 0.4603336101928179,
+          "costo_modelo": 0.6225108225108225,
+          "costo_aprobar_todos": 1.0476190476190477,
+          "ahorro_pct": 40.57851239669422,
+          "rechazados": 908
+        }
+      }
+    },
+    "dif S2-S1": {
+      "valor": 0.06938163789225421,
+      "ic": [
+        0.03339294550811956,
+        0.12111817869671353
+      ]
+    },
+    "dif S3-S2": {
+      "valor": 0.020668592806974223,
+      "ic": [
+        -0.0022876830840467596,
+        0.048729236164054376
+      ]
+    }
+  },
+  "importancia_S2": {
+    "Saldo (5 variables)": [
+      0.015070558764376766,
+      0.0050289859437024145
+    ],
+    "Inversión mensual": [
+      0.05312457599951724,
+      0.006950918043588102
+    ],
+    "Flujo de salario (variabilidad)": [
+      0.007219004301659373,
+      0.004403821567234102
+    ],
+    "Patrón de pagos y gasto": [
+      0.06881246970995222,
+      0.006800669945898855
+    ],
+    "Cuentas bancarias": [
+      0.008103643559378983,
+      0.004039171081149055
+    ],
+    "Solicitud (edad, ingreso, salario, ocupación)": [
+      0.06574615237978759,
+      0.0045772623084102265
+    ]
+  },
+  "fuera_de_tiempo": {
+    "n_train": 5445,
+    "prev_train": 0.013590449954086318,
+    "S1 solicitud": {
+      "mismo_periodo": {
+        "n": 2362,
+        "eventos": 33,
+        "prev": 0.01397121083827265,
+        "auc_pr": 0.013247898159852667,
+        "auc_pr_sobre_prev": 0.9482283470779393,
+        "auc_roc": 0.43301195727129604
+      },
+      "periodo_posterior": {
+        "n": 2345,
+        "eventos": 120,
+        "prev": 0.0511727078891258,
+        "auc_pr": 0.059137894314816454,
+        "auc_pr_sobre_prev": 1.1556530180687048,
+        "auc_roc": 0.5241760299625469
+      }
+    },
+    "S2 solicitud + comportamiento": {
+      "mismo_periodo": {
+        "n": 2362,
+        "eventos": 33,
+        "prev": 0.01397121083827265,
+        "auc_pr": 0.02120583958638839,
+        "auc_pr_sobre_prev": 1.5178240334257387,
+        "auc_roc": 0.5459359589887713
+      },
+      "periodo_posterior": {
+        "n": 2345,
+        "eventos": 120,
+        "prev": 0.0511727078891258,
+        "auc_pr": 0.09547478804257212,
+        "auc_pr_sobre_prev": 1.8657364829985967,
+        "auc_roc": 0.6659775280898875
+      }
+    },
+    "S3 + buró (referencia)": {
+      "mismo_periodo": {
+        "n": 2362,
+        "eventos": 33,
+        "prev": 0.01397121083827265,
+        "auc_pr": 0.019032941175617633,
+        "auc_pr_sobre_prev": 1.362297183539662,
+        "auc_roc": 0.55557724084989
+      },
+      "periodo_posterior": {
+        "n": 2345,
+        "eventos": 120,
+        "prev": 0.0511727078891258,
+        "auc_pr": 0.0987214368746672,
+        "auc_pr_sobre_prev": 1.9291814122591215,
+        "auc_roc": 0.6929438202247191
+      }
+    }
+  },
+  "calibracion_S2": {
+    "ninguno": {
+      "brier": 0.04820518074246643,
+      "p_media": 0.05246515833826654,
+      "prevalencia": 0.05238095238095238
+    },
+    "class_weight": {
+      "brier": 0.20678791307534514,
+      "p_media": 0.4159852277192255,
+      "prevalencia": 0.05238095238095238
+    },
+    "SMOTE": {
+      "brier": 0.20760660903390976,
+      "p_media": 0.4069401380823615,
+      "prevalencia": 0.05238095238095238
+    }
+  },
+  "fuga": {
+    "filas al azar": {
+      "auc_roc": 0.9366601983441766,
+      "auc_pr": 0.8069372737412317
+    },
+    "por cliente": {
+      "auc_roc": 0.8604040642857665,
+      "auc_pr": 0.7005857825614962
+    },
+    "prevalencia": 0.28998
+  }
+}

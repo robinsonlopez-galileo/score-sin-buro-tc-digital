@@ -1,0 +1,579 @@
+{
+  "validacion": {
+    "Act.04 S1 sin buró (LC)": {
+      "prevalencia": 0.05240027045300879,
+      "auc": 0.626,
+      "observado": [
+        0,
+        0,
+        0,
+        0,
+        11.7,
+        17.7
+      ],
+      "simulado": [
+        0.0,
+        0.0,
+        0.1,
+        2.7,
+        11.2,
+        22.3
+      ],
+      "error_abs_medio": 1.316666666666667,
+      "error_abs_max": 4.600000000000001
+    },
+    "Act.04 S2 con buró (LC)": {
+      "prevalencia": 0.05240027045300879,
+      "auc": 0.697,
+      "observado": [
+        0,
+        0,
+        0.4,
+        8.2,
+        24.0,
+        33.9
+      ],
+      "simulado": [
+        0.1,
+        0.4,
+        2.1,
+        11.1,
+        22.1,
+        32.1
+      ],
+      "error_abs_medio": 1.4666666666666661,
+      "error_abs_max": 2.9000000000000004
+    },
+    "Estudio 2 S1": {
+      "prevalencia": 0.05238095238095238,
+      "auc": 0.48009770867862983,
+      "observado": [
+        0.0,
+        0.0,
+        0.0,
+        -0.6,
+        0.4,
+        4.6
+      ],
+      "simulado": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "error_abs_medio": 0.9333333333333332,
+      "error_abs_max": 4.6
+    },
+    "Estudio 2 S2": {
+      "prevalencia": 0.05238095238095238,
+      "auc": 0.7213112897319053,
+      "observado": [
+        -0.4,
+        -0.3,
+        2.3,
+        13.7,
+        20.4,
+        39.9
+      ],
+      "simulado": [
+        0.3,
+        1.0,
+        3.9,
+        14.8,
+        26.0,
+        35.6
+      ],
+      "error_abs_medio": 2.433333333333333,
+      "error_abs_max": 5.600000000000001
+    },
+    "Estudio 2 S3": {
+      "prevalencia": 0.05238095238095238,
+      "auc": 0.7702449135232888,
+      "observado": [
+        0.0,
+        0.0,
+        4.1,
+        17.5,
+        29.1,
+        40.6
+      ],
+      "simulado": [
+        1.8,
+        4.1,
+        9.6,
+        23.3,
+        34.4,
+        42.9
+      ],
+      "error_abs_medio": 4.133333333333332,
+      "error_abs_max": 5.800000000000001
+    }
+  },
+  "escenarios": [
+    {
+      "prevalencia": 0.03,
+      "auc": 0.6,
+      "razon_equilibrio_1pct": 18.0,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.0,
+      "ahorro_10": 0.01,
+      "ahorro_15": 0.3,
+      "ahorro_20": 1.88
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.626,
+      "razon_equilibrio_1pct": 14.4,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.0,
+      "ahorro_10": 0.12,
+      "ahorro_15": 1.22,
+      "ahorro_20": 4.24
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.65,
+      "razon_equilibrio_1pct": 11.55,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.01,
+      "ahorro_10": 0.53,
+      "ahorro_15": 2.8,
+      "ahorro_20": 7.04
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.7,
+      "razon_equilibrio_1pct": 6.85,
+      "ahorro_2": 0.01,
+      "ahorro_3": 0.04,
+      "ahorro_5": 0.34,
+      "ahorro_10": 3.07,
+      "ahorro_15": 8.11,
+      "ahorro_20": 14.16
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.72,
+      "razon_equilibrio_1pct": 5.45,
+      "ahorro_2": 0.03,
+      "ahorro_3": 0.14,
+      "ahorro_5": 0.79,
+      "ahorro_10": 4.86,
+      "ahorro_15": 10.88,
+      "ahorro_20": 17.38
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.75,
+      "razon_equilibrio_1pct": 3.7,
+      "ahorro_2": 0.18,
+      "ahorro_3": 0.58,
+      "ahorro_5": 2.11,
+      "ahorro_10": 8.37,
+      "ahorro_15": 15.6,
+      "ahorro_20": 22.52
+    },
+    {
+      "prevalencia": 0.03,
+      "auc": 0.8,
+      "razon_equilibrio_1pct": 1.75,
+      "ahorro_2": 1.36,
+      "ahorro_3": 2.91,
+      "ahorro_5": 6.66,
+      "ahorro_10": 16.39,
+      "ahorro_15": 24.85,
+      "ahorro_20": 31.89
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.6,
+      "razon_equilibrio_1pct": 10.15,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.0,
+      "ahorro_10": 0.93,
+      "ahorro_15": 7.22,
+      "ahorro_20": 18.46
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.626,
+      "razon_equilibrio_1pct": 8.15,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.06,
+      "ahorro_10": 2.62,
+      "ahorro_15": 10.91,
+      "ahorro_20": 21.95
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.65,
+      "razon_equilibrio_1pct": 6.55,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.02,
+      "ahorro_5": 0.3,
+      "ahorro_10": 4.91,
+      "ahorro_15": 14.48,
+      "ahorro_20": 25.23
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.7,
+      "razon_equilibrio_1pct": 3.9,
+      "ahorro_2": 0.09,
+      "ahorro_3": 0.42,
+      "ahorro_5": 2.2,
+      "ahorro_10": 11.36,
+      "ahorro_15": 22.32,
+      "ahorro_20": 32.27
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.72,
+      "razon_equilibrio_1pct": 3.05,
+      "ahorro_2": 0.26,
+      "ahorro_3": 0.96,
+      "ahorro_5": 3.69,
+      "ahorro_10": 14.43,
+      "ahorro_15": 25.58,
+      "ahorro_20": 35.17
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.75,
+      "razon_equilibrio_1pct": 2.1,
+      "ahorro_2": 0.91,
+      "ahorro_3": 2.43,
+      "ahorro_5": 6.79,
+      "ahorro_10": 19.46,
+      "ahorro_15": 30.62,
+      "ahorro_20": 39.61
+    },
+    {
+      "prevalencia": 0.052,
+      "auc": 0.8,
+      "razon_equilibrio_1pct": 1.0,
+      "ahorro_2": 3.88,
+      "ahorro_3": 7.29,
+      "ahorro_5": 14.27,
+      "ahorro_10": 28.86,
+      "ahorro_15": 39.47,
+      "ahorro_20": 47.38
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.6,
+      "razon_equilibrio_1pct": 6.4,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.0,
+      "ahorro_5": 0.18,
+      "ahorro_10": 8.92,
+      "ahorro_15": 27.47,
+      "ahorro_20": 43.21
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.626,
+      "razon_equilibrio_1pct": 5.15,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.04,
+      "ahorro_5": 0.89,
+      "ahorro_10": 12.71,
+      "ahorro_15": 30.12,
+      "ahorro_20": 44.33
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.65,
+      "razon_equilibrio_1pct": 4.15,
+      "ahorro_2": 0.02,
+      "ahorro_3": 0.23,
+      "ahorro_5": 2.21,
+      "ahorro_10": 16.32,
+      "ahorro_15": 32.78,
+      "ahorro_20": 45.76
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.7,
+      "razon_equilibrio_1pct": 2.45,
+      "ahorro_2": 0.52,
+      "ahorro_3": 1.91,
+      "ahorro_5": 7.05,
+      "ahorro_10": 24.12,
+      "ahorro_15": 38.75,
+      "ahorro_20": 49.64
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.72,
+      "razon_equilibrio_1pct": 1.95,
+      "ahorro_2": 1.12,
+      "ahorro_3": 3.28,
+      "ahorro_5": 9.67,
+      "ahorro_10": 27.34,
+      "ahorro_15": 41.28,
+      "ahorro_20": 51.44
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.75,
+      "razon_equilibrio_1pct": 1.35,
+      "ahorro_2": 2.75,
+      "ahorro_3": 6.2,
+      "ahorro_5": 14.24,
+      "ahorro_10": 32.3,
+      "ahorro_15": 45.2,
+      "ahorro_20": 54.36
+    },
+    {
+      "prevalencia": 0.08,
+      "auc": 0.8,
+      "razon_equilibrio_1pct": 1.0,
+      "ahorro_2": 7.89,
+      "ahorro_3": 13.44,
+      "ahorro_5": 23.37,
+      "ahorro_10": 40.98,
+      "ahorro_15": 52.13,
+      "ahorro_20": 59.77
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.6,
+      "razon_equilibrio_1pct": 5.0,
+      "ahorro_2": 0.0,
+      "ahorro_3": 0.02,
+      "ahorro_5": 1.0,
+      "ahorro_10": 19.08,
+      "ahorro_15": 40.95,
+      "ahorro_20": 55.11
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.626,
+      "razon_equilibrio_1pct": 4.05,
+      "ahorro_2": 0.01,
+      "ahorro_3": 0.2,
+      "ahorro_5": 2.76,
+      "ahorro_10": 22.52,
+      "ahorro_15": 42.26,
+      "ahorro_20": 55.47
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.65,
+      "razon_equilibrio_1pct": 3.25,
+      "ahorro_2": 0.1,
+      "ahorro_3": 0.75,
+      "ahorro_5": 5.11,
+      "ahorro_10": 25.77,
+      "ahorro_15": 43.87,
+      "ahorro_20": 56.13
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.7,
+      "razon_equilibrio_1pct": 1.95,
+      "ahorro_2": 1.17,
+      "ahorro_3": 3.74,
+      "ahorro_5": 11.64,
+      "ahorro_10": 32.74,
+      "ahorro_15": 48.05,
+      "ahorro_20": 58.42
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.72,
+      "razon_equilibrio_1pct": 1.55,
+      "ahorro_2": 2.2,
+      "ahorro_3": 5.71,
+      "ahorro_5": 14.73,
+      "ahorro_10": 35.61,
+      "ahorro_15": 49.96,
+      "ahorro_20": 59.63
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.75,
+      "razon_equilibrio_1pct": 1.05,
+      "ahorro_2": 4.57,
+      "ahorro_3": 9.48,
+      "ahorro_5": 19.77,
+      "ahorro_10": 40.02,
+      "ahorro_15": 53.03,
+      "ahorro_20": 61.73
+    },
+    {
+      "prevalencia": 0.1,
+      "auc": 0.8,
+      "razon_equilibrio_1pct": 1.0,
+      "ahorro_2": 11.0,
+      "ahorro_3": 17.8,
+      "ahorro_5": 29.18,
+      "ahorro_10": 47.73,
+      "ahorro_15": 58.67,
+      "ahorro_20": 65.87
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.6,
+      "razon_equilibrio_1pct": 3.55,
+      "ahorro_2": 0.01,
+      "ahorro_3": 0.34,
+      "ahorro_5": 6.03,
+      "ahorro_10": 37.85,
+      "ahorro_15": 57.71,
+      "ahorro_20": 68.24
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.626,
+      "razon_equilibrio_1pct": 2.85,
+      "ahorro_2": 0.14,
+      "ahorro_3": 1.33,
+      "ahorro_5": 9.58,
+      "ahorro_10": 39.45,
+      "ahorro_15": 57.98,
+      "ahorro_20": 68.28
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.65,
+      "razon_equilibrio_1pct": 2.3,
+      "ahorro_2": 0.58,
+      "ahorro_3": 2.98,
+      "ahorro_5": 13.1,
+      "ahorro_10": 41.29,
+      "ahorro_15": 58.49,
+      "ahorro_20": 68.43
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.7,
+      "razon_equilibrio_1pct": 1.35,
+      "ahorro_2": 3.22,
+      "ahorro_3": 8.42,
+      "ahorro_5": 20.92,
+      "ahorro_10": 45.9,
+      "ahorro_15": 60.46,
+      "ahorro_20": 69.28
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.72,
+      "razon_equilibrio_1pct": 1.1,
+      "ahorro_2": 5.05,
+      "ahorro_3": 11.22,
+      "ahorro_5": 24.2,
+      "ahorro_10": 47.95,
+      "ahorro_15": 61.55,
+      "ahorro_20": 69.87
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.75,
+      "razon_equilibrio_1pct": 1.0,
+      "ahorro_2": 8.63,
+      "ahorro_3": 15.99,
+      "ahorro_5": 29.29,
+      "ahorro_10": 51.23,
+      "ahorro_15": 63.46,
+      "ahorro_20": 71.02
+    },
+    {
+      "prevalencia": 0.136,
+      "auc": 0.8,
+      "razon_equilibrio_1pct": 1.0,
+      "ahorro_2": 16.72,
+      "ahorro_3": 25.26,
+      "ahorro_5": 38.26,
+      "ahorro_10": 57.17,
+      "ahorro_15": 67.3,
+      "ahorro_20": 73.6
+    }
+  ],
+  "banco_azul": {
+    "Segmento C": {
+      "prevalencia": 0.07,
+      "auc_interno": 0.65,
+      "razon_equilibrio_1pct": 4.75,
+      "razon_equilibrio_1pct_auc_comportamiento": 2.25,
+      "ahorro_2": 0.01,
+      "rechazo_2": 0.0,
+      "ahorro_3": 0.11,
+      "rechazo_3": 0.2,
+      "ahorro_5": 1.25,
+      "rechazo_5": 2.3,
+      "ahorro_10": 11.79,
+      "rechazo_10": 22.7,
+      "ahorro_15": 26.45,
+      "rechazo_15": 49.5,
+      "ahorro_20": 39.27,
+      "rechazo_20": 69.5,
+      "ahorro_5_auc_comportamiento": 7.33
+    },
+    "Segmento B": {
+      "prevalencia": 0.1,
+      "auc_interno": 0.6,
+      "razon_equilibrio_1pct": 5.0,
+      "razon_equilibrio_1pct_auc_comportamiento": 1.55,
+      "ahorro_2": 0.0,
+      "rechazo_2": 0.0,
+      "ahorro_3": 0.02,
+      "rechazo_3": 0.1,
+      "ahorro_5": 1.0,
+      "rechazo_5": 3.8,
+      "ahorro_10": 19.08,
+      "rechazo_10": 55.9,
+      "ahorro_15": 40.95,
+      "rechazo_15": 89.9,
+      "ahorro_20": 55.11,
+      "rechazo_20": 98.1,
+      "ahorro_5_auc_comportamiento": 14.73
+    },
+    "Total digital": {
+      "prevalencia": 0.136,
+      "auc_interno": 0.62,
+      "razon_equilibrio_1pct": 3.0,
+      "razon_equilibrio_1pct_auc_comportamiento": 1.1,
+      "ahorro_2": 0.09,
+      "rechazo_2": 0.3,
+      "ahorro_3": 1.03,
+      "rechazo_3": 3.1,
+      "ahorro_5": 8.73,
+      "rechazo_5": 24.1,
+      "ahorro_10": 39.04,
+      "rechazo_10": 81.1,
+      "ahorro_15": 57.89,
+      "rechazo_15": 96.5,
+      "ahorro_20": 68.26,
+      "rechazo_20": 99.3,
+      "ahorro_5_auc_comportamiento": 24.2
+    },
+    "Segmento A": {
+      "prevalencia": 0.22,
+      "auc_interno": 0.62,
+      "razon_equilibrio_1pct": 1.7,
+      "razon_equilibrio_1pct_auc_comportamiento": 1.0,
+      "ahorro_2": 2.44,
+      "rechazo_2": 7.7,
+      "ahorro_3": 10.92,
+      "rechazo_3": 30.8,
+      "ahorro_5": 33.44,
+      "rechazo_5": 74.7,
+      "ahorro_10": 64.61,
+      "rechazo_10": 98.8,
+      "ahorro_15": 76.37,
+      "rechazo_15": 99.9,
+      "ahorro_20": 82.27,
+      "rechazo_20": 100.0,
+      "ahorro_5_auc_comportamiento": 44.06
+    }
+  }
+}
